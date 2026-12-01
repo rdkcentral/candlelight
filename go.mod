@@ -1,4 +1,4 @@
-module github.com/xmidt-org/candlelight
+module github.com/rdkcentral/candlelight
 
 go 1.26.5
 
