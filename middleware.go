@@ -12,8 +12,8 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/wrphttp"
+	"github.com/rdkcentral/wrp-go/v5"
+	"github.com/rdkcentral/wrphttp"
 
 	"go.opentelemetry.io/otel/propagation"
 	"go.opentelemetry.io/otel/trace"
