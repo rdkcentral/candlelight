@@ -1,10 +1,10 @@
 module github.com/rdkcentral/candlelight
 
-go 1.26.5
+go 1.26.10
 
 require (
 	github.com/rdkcentral/wrp-go/v5 v5.4.9
-	github.com/rdkcentral/wrphttp v0.4.4
+	github.com/rdkcentral/wrphttp v0.4.5
 	github.com/stretchr/testify v1.12.1
 	go.opentelemetry.io/otel v1.48.0
 	go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc v1.47.0
