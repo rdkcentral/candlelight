@@ -4,7 +4,7 @@ go 1.26.10
 
 require (
 	github.com/rdkcentral/wrp-go/v5 v5.4.10
-	github.com/rdkcentral/wrphttp v0.4.5
+	github.com/rdkcentral/wrphttp v0.4.6
 	github.com/stretchr/testify v1.12.1
 	go.opentelemetry.io/otel v1.48.0
 	go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc v1.48.0
