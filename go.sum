@@ -17,8 +17,8 @@ github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0 h1:vzlTzzi4tHLa/JQdIE5LeXw6SEX
 github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0/go.mod h1:FHXQZnW5pA0txiMr3jApv9uNJzZ+7mYZd+u+PPenCFU=
 github.com/philhofer/fwd v1.2.0 h1:e6DnBTl7vGY+Gz322/ASL4Gyp1FspeMvx1RNDoToZuM=
 github.com/philhofer/fwd v1.2.0/go.mod h1:RqIHx9QI14HlwKwm98g9Re5prTQ6LdeRQn+gXJFxsJM=
-github.com/rdkcentral/wrp-go/v5 v5.4.9 h1:PMX3EwFVfB7PKubfRYRF1VUmOdFtXoZu7SwnETbm8ro=
-github.com/rdkcentral/wrp-go/v5 v5.4.9/go.mod h1:qxUzZD2aPqnhxmQHl55R+nbogR0F5kJReQnPcGenZpg=
+github.com/rdkcentral/wrp-go/v5 v5.4.10 h1:73UKFVUWZwd/08gmRlSzAf3NQnAWsOoz9b9FEgzzAxw=
+github.com/rdkcentral/wrp-go/v5 v5.4.10/go.mod h1:qxUzZD2aPqnhxmQHl55R+nbogR0F5kJReQnPcGenZpg=
 github.com/rdkcentral/wrphttp v0.4.5 h1:tqngTgNS2e6/kuNHJ1cfxDZ2/CoZi+8AmDNodgXDbTw=
 github.com/rdkcentral/wrphttp v0.4.5/go.mod h1:XKYHzsHp84ngzEe+5AWsUuUeYxd2YVHLwtAcvZrUf9c=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
